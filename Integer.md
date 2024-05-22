@@ -8,6 +8,9 @@
 
 値が `0` より小さい時 `true` を、それ以外の時 `false` を返します。
 
+> [!TIP]
+> このメソッドは .NET 7 以上の場合、内部でそれぞれ [Int32.IsNegative](https://learn.microsoft.com/ja-jp/dotnet/api/system.int32.isnegative?view=net-7.0) および [Int64.IsNegative](https://learn.microsoft.com/ja-jp/dotnet/api/system.int64.isnegative?view=net-7.0) を呼び出します。
+
 ```cs
 public static bool IsNegativeExclusive(this int x);
 ```
