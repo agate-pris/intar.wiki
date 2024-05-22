@@ -47,6 +47,9 @@ public static bool IsPositiveExclusive(this long x);
 
 値が `0` 以上の時 `true` を、それ以外の時 `false` を返します。
 
+> [!TIP]
+> このメソッドは .NET 7 以上の場合、内部でそれぞれ [Int32.IsPositive](https://learn.microsoft.com/ja-jp/dotnet/api/system.int32.ispositive?view=net-7.0) および [Int64.IsPositive](https://learn.microsoft.com/ja-jp/dotnet/api/system.int64.ispositive?view=net-7.0) を呼び出します。
+
 ```cs
 public static bool IsPositiveInclusive(this int x);
 ```
