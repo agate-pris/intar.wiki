@@ -18,11 +18,11 @@ C# で実装されており、主に Unity での利用を念頭に置いて設�
 
 [Unity Package Manager](https://docs.unity3d.com/ja/2021.3/Manual/upm-ui.html) からこのリポジトリを参照するだけでセットアップが完了します。
 
-![intar_add](https://github.com/agate-pris/Intar/assets/12880631/8723ab51-92ce-4450-9eee-f1b9f159c34f)
+![intar_add](https://github.com/agate-pris/Intar/assets/12880631/9b278916-985f-4bf9-be75-3e4e0ae8f271)
 
 他のアセンブリから使う場合は、アセンブリディフィニションに参照を追加してください。
 
-ここに画像を挿入
+![inatr_set](https://github.com/agate-pris/Intar/assets/12880631/ca3c68fb-f05b-49e4-ac5f-8777870e748f)
 
 > [!NOTE]
 > NuGet パッケージ マネージャーには対応していません。
