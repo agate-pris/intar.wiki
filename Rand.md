@@ -10,3 +10,5 @@
 
 > [!NOTE]
 > 分布は未実装です。
+
+# Xoroshiro128StarStar
