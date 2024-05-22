@@ -38,6 +38,13 @@ C# で実装されており、主に Unity での利用を念頭に置いて設�
 > [!CAUTION]
 > 廃止予定
 
+## [Mathematics](https://github.com/agate-pris/Intar/wiki/Mathematics)
+
+> [!IMPORTANT]
+> **未実装**
+
+Unity.Mathematics に類似したいくつかの行列などのライブラリを提供します。
+
 ## [Rand](https://github.com/agate-pris/Intar/wiki/Rand)
 
 乱数生成機を提供します。
