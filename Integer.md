@@ -28,6 +28,32 @@ public static bool IsNegativeInclusive(this long x);
 ```
 
 ## Sign.IsPositiveExclusive メソッド
+
+```cs
+public static bool IsPositiveExclusive(this int x);
+```
+
+```cs
+public static bool IsPositiveExclusive(this long x);
+```
+
 ## Sign.IsPositiveInclusive メソッド
 
+```cs
+public static bool IsPositiveInclusive(this int x);
+```
+
+```cs
+public static bool IsPositiveInclusive(this long x);
+```
+
 ## Sign.IsZero メソッド
+
+```cs
+public static bool IsZero(this int x);
+```
+
+```cs
+public static bool IsZero(this long x);
+```
+
