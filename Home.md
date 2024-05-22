@@ -29,34 +29,24 @@ Unity Package Manager からこのリポジトリを参照するだけでセッ�
 
 # ライブラリ
 
-## Integer
+## [Integer](https://github.com/agate-pris/Intar/wiki/Integer)
 
 > [!WARNING]
 > 未実装。Num の内容はこちらに移動予定
 
 整数に関する拡張演算を提供します。
 
-## Math
+## [Math](https://github.com/agate-pris/Intar/wiki/Math)
 
 数学系の関数を提供します。
 
-## Rand
+## [Rand](https://github.com/agate-pris/Intar/wiki/Rand)
 
 乱数生成機を提供します。
 
-以下は個別の記事に移動。
-
-生成される乱数のエントロピーは個別のアルゴリズムに依拠しますが、多くのアルゴリズムは以下の点で `System.Random` や `UnityEngine.Random` より優れています。
-
-ここに強みを書く。
-
-- 生成機自体をインスタンス化することができます。生成機はクラスではなく構造体であるため、多数の生成機を CPU キャッシュに乗せて高速に生成できることが期待できます。
-- クラス名自体がアルゴリズム名になっているため、そのアルゴリズムが明らかです。
-  - このため、将来のバージョンアップで得られる乱数列が変わってしまう心配がありません。(**内容を保証するものではありません**)
-
-> [!NOTE]
-> 分布は未実装です。
-
-## Splines
+## [Splines](https://github.com/agate-pris/Intar/wiki/Splines)
 
 スプライン曲線を提供します。
+
+> [!WARNING]
+> 未実装。
