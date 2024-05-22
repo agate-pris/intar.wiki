@@ -31,9 +31,6 @@ C# で実装されており、主に Unity での利用を念頭に置いて設�
 
 ## [Integer](https://github.com/agate-pris/Intar/wiki/Integer)
 
-> [!WARNING]
-> 未実装。Num の内容はこちらに移動予定
-
 整数に関する拡張演算を提供します。
 
 ## Math
