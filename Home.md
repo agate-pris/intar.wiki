@@ -36,9 +36,10 @@ C# で実装されており、主に Unity での利用を念頭に置いて設�
 
 整数に関する拡張演算を提供します。
 
-## [Math](https://github.com/agate-pris/Intar/wiki/Math)
+## Math
 
-数学系の関数を提供します。
+> [!CAUTION]
+> 廃止予定
 
 ## [Rand](https://github.com/agate-pris/Intar/wiki/Rand)
 
