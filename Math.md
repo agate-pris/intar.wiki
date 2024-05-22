@@ -1,2 +1,2 @@
-> [!WARNING]
+> [!CAUTION]
 > 廃止予定
