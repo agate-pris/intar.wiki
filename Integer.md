@@ -20,6 +20,15 @@ Assert.IsFalse(0.IsPositiveExclusive());
 Assert.IsFalse(0L.IsPositiveExclusive());
 ```
 
+> [!NOTE]
+> 負数の場合メンバー アクセス式 `.` が単項 `-` 演算子に優先されるため、カッコで括る必要があります。
+
+```cs
+// エラー
+// _ =-1.IsZero();
+_ = (-1).IsZero();
+```
+
 ## Sign.IsNegativeExclusive メソッド
 
 値が `0` より小さい時 `true` を、それ以外の時 `false` を返します。
