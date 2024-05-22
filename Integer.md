@@ -2,6 +2,9 @@
 
 # BitOperations
 
+> [!NOTE]
+> あとで書く
+
 # Sign
 
 符号に関するメソッドを提供します。
@@ -98,3 +101,6 @@ public static bool IsZero(this long x);
 ```
 
 # Wrapping
+
+> [!NOTE]
+> あとで書く
