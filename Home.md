@@ -16,9 +16,9 @@ C# で実装されており、主に Unity での利用を念頭に置いて設�
 
 ## セットアップ
 
-Unity Package Manager からこのリポジトリを参照するだけでセットアップが完了します。
+[Unity Package Manager](https://docs.unity3d.com/ja/2021.3/Manual/upm-ui.html) からこのリポジトリを参照するだけでセットアップが完了します。
 
-ここに画像を挿入
+![intar_add](https://github.com/agate-pris/Intar/assets/12880631/8723ab51-92ce-4450-9eee-f1b9f159c34f)
 
 他のアセンブリから使う場合は、アセンブリディフィニションに参照を追加してください。
 
