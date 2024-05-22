@@ -4,11 +4,14 @@
 
 符号に関するメソッドを提供します。
 
+> [!TIP]
+> すべてのメソッドは拡張メソッドの形式で提供されます。`using AgatePris.Intar.Integer` ディレクティブを使用してスコープに含めることで、インスタンス メソッドのように呼び出すことができます。
+
 ## Sign.IsNegativeExclusive メソッド
 
 値が `0` より小さい時 `true` を、それ以外の時 `false` を返します。
 
-> [!TIP]
+> [!NOTE]
 > このメソッドは .NET 7 以上の場合、内部でそれぞれ [Int32.IsNegative](https://learn.microsoft.com/ja-jp/dotnet/api/system.int32.isnegative?view=net-7.0) および [Int64.IsNegative](https://learn.microsoft.com/ja-jp/dotnet/api/system.int64.isnegative?view=net-7.0) を呼び出します。
 
 ```cs
@@ -47,7 +50,7 @@ public static bool IsPositiveExclusive(this long x);
 
 値が `0` 以上の時 `true` を、それ以外の時 `false` を返します。
 
-> [!TIP]
+> [!NOTE]
 > このメソッドは .NET 7 以上の場合、内部でそれぞれ [Int32.IsPositive](https://learn.microsoft.com/ja-jp/dotnet/api/system.int32.ispositive?view=net-7.0) および [Int64.IsPositive](https://learn.microsoft.com/ja-jp/dotnet/api/system.int64.ispositive?view=net-7.0) を呼び出します。
 
 ```cs
