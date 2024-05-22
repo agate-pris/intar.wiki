@@ -25,7 +25,7 @@ C# で実装されており、主に Unity での利用を念頭に置いて設�
 ![inatr_set](https://github.com/agate-pris/Intar/assets/12880631/ca3c68fb-f05b-49e4-ac5f-8777870e748f)
 
 > [!NOTE]
-> NuGet パッケージ マネージャーには対応していません。
+> [NuGet パッケージ マネージャー](https://www.nuget.org/) には対応していません。
 
 # ライブラリ
 
