@@ -5,7 +5,19 @@
 符号に関するメソッドを提供します。
 
 > [!TIP]
-> すべてのメソッドは拡張メソッドの形式で提供されます。`using AgatePris.Intar.Integer` ディレクティブを使用してスコープに含めることで、インスタンス メソッドのように呼び出すことができます。
+> すべてのメソッドは拡張メソッドの形式で提供されます。
+>
+> ```cs
+> using AgatePris.Intar.Integer;
+> ```
+>
+> 上記のように `using AgatePris.Intar.Integer` ディレクティブを使用してスコープに含めることで、以下のように呼び出すことができます。
+> ```cs
+> Assert.IsTrue(0.IsNegativeInclusive());
+> Assert.IsTrue(0L.IsNegativeInclusive())
+> Assert.IsFalse(0.IsPositiveExclusive());
+> Assert.IsFalse(0L.IsPositiveExclusive());
+> ```
 
 ## Sign.IsNegativeExclusive メソッド
 
