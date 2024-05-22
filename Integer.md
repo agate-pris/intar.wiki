@@ -5,6 +5,29 @@
 > [!NOTE]
 > あとで書く
 
+## BitOperations.LeadingZeroCount メソッド
+
+> [!NOTE]
+> あとで書く
+
+> [!NOTE]
+> このメソッドは .NET 7 以上の場合、内部で [System.BitOperations.LeadingZeroCount](https://learn.microsoft.com/ja-jp/dotnet/api/system.numerics.bitoperations.leadingzerocount?view=net-7.0) を呼び出します。
+
+## BitOperations.PopCount メソッド
+
+> [!NOTE]
+> あとで書く
+
+## BitOperations.RotateLeft メソッド
+
+> [!NOTE]
+> あとで書く
+
+## BitOperations.RotateRight メソッド
+
+> [!NOTE]
+> あとで書く
+
 # Sign
 
 符号に関するメソッドを提供します。
