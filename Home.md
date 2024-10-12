@@ -10,17 +10,16 @@
 
 整数に関する拡張演算を提供します。
 
-## Math
+## Mathi
 
-> [!CAUTION]
-> 廃止予定
+正数演算を用いた特殊関数の近似などを提供します。
 
-## [Mathematics](https://github.com/agate-pris/Intar/wiki/Mathematics)
+## Numerics
+
+固定小数点数と Unity.Mathematics に類似したいくつかのベクトル、行列などのライブラリを提供します。
 
 > [!IMPORTANT]
-> **未実装**
-
-Unity.Mathematics に類似したいくつかの行列などのライブラリを提供します。
+> 行列については未実装です。
 
 ## [Rand](https://github.com/agate-pris/Intar/wiki/Rand)
 
