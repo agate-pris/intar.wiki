@@ -8,28 +8,32 @@
 
 # ライブラリ
 
-## [Integer](https://github.com/agate-pris/Intar/wiki/Integer)
+## Extensions
 
-整数に関する拡張演算を提供します。
+## Rand
+
+## BitOperations
+
+[`System.Numerics.BitOperations`](https://learn.microsoft.com/ja-jp/dotnet/api/system.numerics.bitoperations) が .NET Core 3.0 ､ .NET 5 からの提供であるため Unity では利用できないので､ 他の主機能の実装に必要なメソッドを優先として実装する。
 
 ## Mathi
 
-正数演算を用いた特殊関数の近似などを提供します。
+正数演算を用いた特殊関数の近似などを提供する。
+
+## Overflowing
+
+オーバーフローを取り扱う。
 
 ## Numerics
 
-固定小数点数と Unity.Mathematics に類似したいくつかのベクトル、行列などのライブラリを提供します。
+固定小数点数と Unity.Mathematics に類似したいくつかのベクトル、行列などのライブラリを提供する。
 
 > [!IMPORTANT]
-> 行列については未実装です。
-
-## [Rand](https://github.com/agate-pris/Intar/wiki/Rand)
-
-乱数生成機を提供します。
+> 行列については未実装。
 
 ## [Splines](https://github.com/agate-pris/Intar/wiki/Splines)
 
-スプライン曲線を提供します。
+スプライン曲線を提供する。
 
 > [!WARNING]
 > 未実装。
