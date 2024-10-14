@@ -6,6 +6,43 @@
 
 - https://agate-pris.github.io/intar/index.html
 
+# ドキュメンテーション
+
+## アラート
+
+DocFX のドキュメント https://dotnet.github.io/docfx/docs/markdown.html#alerts に従う。
+
+> [!NOTE]
+> ざっと目を通しただけでも、ユーザーが気づくべき情報。
+
+> [!TIP]
+> ユーザーがより成功するためのオプション情報。
+
+> [!IMPORTANT]
+> ユーザーの成功に必要不可欠な情報。
+
+> [!Caution]
+> ある行為がもたらす潜在的な否定的結果。
+
+> [!WARNING]
+> ある行為がもたらす危険な結果。
+
+XML ドキュメントとの整合性のため以下のように記述する。
+
+```cs
+/// <summary>
+/// The summary
+/// </summary>
+/// <param name="x">para x</param>
+/// <returns>The returns</returns>
+/// <remarks>
+/// <div class="CAUTION alert alert-info">
+/// <h5>Caution</h5>
+/// <para>The caution</para>
+/// </div>
+/// </remarks>
+```
+
 # ライブラリ
 
 ## Extensions
