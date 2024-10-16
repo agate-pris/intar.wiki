@@ -125,6 +125,10 @@ XML ドキュメントとの整合性のため以下のように記述する。
 - Unity Mathematics
   - https://docs.unity3d.com/ja/current/Manual/com.unity.mathematics.html
   - https://docs.unity3d.com/Packages/com.unity.mathematics@latest
+- Eigen
+  - https://eigen.tuxfamily.org/index.php
+  - https://libeigen.gitlab.io/docs/
+  - https://gitlab.com/libeigen/eigen
 
 # ライブラリ
 
