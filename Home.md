@@ -83,6 +83,13 @@ XML ドキュメントとの整合性のため以下のように記述する。
 > | `I39F15` | ベクトルの大きさ
 > | `U39F15` | 符号なし
 
+## 128 ビット整数値の実装
+
+以下を参考にする。
+
+- https://github.com/dotnet/runtime/blob/main/src/libraries/System.Private.CoreLib/src/System/Int128.cs
+- https://github.com/dotnet/runtime/blob/main/src/libraries/System.Private.CoreLib/src/System/UInt128.cs
+
 # ライブラリ
 
 ## Extensions
