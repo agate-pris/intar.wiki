@@ -101,6 +101,22 @@ XML ドキュメントとの整合性のため以下のように記述する。
   - https://crates.io/crates/fixed
   - https://docs.rs/fixed
 
+## ベクトル・行列・クォータニオンの設計と実装
+
+以下を参考にする。
+
+- nalgebra
+  - https://nalgebra.org/
+  - https://github.com/dimforge/nalgebra
+  - https://docs.rs/nalgebra
+- https://learn.microsoft.com/ja-jp/dotnet/api/system.numerics
+  - https://learn.microsoft.com/ja-jp/dotnet/api/system.numerics.vector2
+  - https://learn.microsoft.com/ja-jp/dotnet/api/system.numerics.vector3
+  - https://learn.microsoft.com/ja-jp/dotnet/api/system.numerics.vector4
+  - https://learn.microsoft.com/ja-jp/dotnet/api/system.numerics.matrix3x2
+  - https://learn.microsoft.com/ja-jp/dotnet/api/system.numerics.matrix4x4
+  - https://learn.microsoft.com/ja-jp/dotnet/api/system.numerics.quaternion
+
 # ライブラリ
 
 ## Extensions
