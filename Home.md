@@ -131,6 +131,16 @@ XML ドキュメントとの整合性のため以下のように記述する。
   - https://gitlab.com/libeigen/eigen
 - https://www.boost.org/doc/libs/release/libs/qvm/doc/html/index.html
 
+## あたり判定の設計と実装
+
+以下を参考にする。
+
+- http://marupeke296.com/COL_main.html
+- Unity
+  - https://docs.unity3d.com/ja/current/ScriptReference/Bounds.html
+  - https://docs.unity3d.com/ja/current/Manual/class-BoxCollider2D.html
+  - https://docs.unity3d.com/ja/current/ScriptReference/BoxCollider2D.html
+
 # ライブラリ
 
 ## Extensions
