@@ -129,6 +129,7 @@ XML ドキュメントとの整合性のため以下のように記述する。
   - https://eigen.tuxfamily.org/index.php
   - https://libeigen.gitlab.io/docs/
   - https://gitlab.com/libeigen/eigen
+- https://www.boost.org/doc/libs/release/libs/qvm/doc/html/index.html
 
 # ライブラリ
 
