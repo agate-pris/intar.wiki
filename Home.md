@@ -116,6 +116,15 @@ XML ドキュメントとの整合性のため以下のように記述する。
   - https://learn.microsoft.com/ja-jp/dotnet/api/system.numerics.matrix3x2
   - https://learn.microsoft.com/ja-jp/dotnet/api/system.numerics.matrix4x4
   - https://learn.microsoft.com/ja-jp/dotnet/api/system.numerics.quaternion
+- Unity Engine
+  - https://docs.unity3d.com/ja/current/ScriptReference/Vector2.html
+  - https://docs.unity3d.com/ja/current/ScriptReference/Vector3.html
+  - https://docs.unity3d.com/ja/current/ScriptReference/Vector4.html
+  - https://docs.unity3d.com/ja/current/ScriptReference/Quaternion.html
+  - https://docs.unity3d.com/ja/current/ScriptReference/Matrix4x4.html
+- Unity Mathematics
+  - https://docs.unity3d.com/ja/current/Manual/com.unity.mathematics.html
+  - https://docs.unity3d.com/Packages/com.unity.mathematics@latest
 
 # ライブラリ
 
