@@ -90,6 +90,13 @@ XML ドキュメントとの整合性のため以下のように記述する。
 - https://github.com/dotnet/runtime/blob/main/src/libraries/System.Private.CoreLib/src/System/Int128.cs
 - https://github.com/dotnet/runtime/blob/main/src/libraries/System.Private.CoreLib/src/System/UInt128.cs
 
+## 固定小数点数の設計と実装
+
+備えるべきメソッドについては `System.Int128` と `System.UInt128` の他、以下を参考にする。
+
+- https://doc.rust-lang.org/std/primitive.i32.html
+- https://doc.rust-lang.org/std/primitive.u32.html
+
 # ライブラリ
 
 ## Extensions
