@@ -96,6 +96,10 @@ XML ドキュメントとの整合性のため以下のように記述する。
 
 - https://doc.rust-lang.org/std/primitive.i32.html
 - https://doc.rust-lang.org/std/primitive.u32.html
+- tspiteri fixed
+  - https://gitlab.com/tspiteri/fixed
+  - https://crates.io/crates/fixed
+  - https://docs.rs/fixed
 
 # ライブラリ
 
